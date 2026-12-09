@@ -33,7 +33,7 @@ Rust core API · Python agents/ML · Flutter mobile (pending benchmark) · TypeS
 Ask in the issue or PR. When a request touches consent, safety, language or community data, pause and ask a human maintainer rather than guessing.
 
 <!-- AGENTOS:BEGIN (managed by AgentOS fleet_deploy.py - edit templates/CONSTITUTION.md instead) -->
-# AgentOS rules (Claude Code)
+## AgentOS rules (Claude Code)
 
 You are **claude-code** in the AgentOS fleet. AgentOS-Hub tools appear as `mcp__agentos-hub__*`.
 
