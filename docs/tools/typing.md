@@ -39,4 +39,4 @@ The capitals are the same letters with the code point one lower: Ḓ U+1E12, Ḽ
 
 If you type `divha`, `luga`, `nwa` or `tala` with a plain keyboard, the text kernel can restore the intended Tshivenda spelling when the word is unambiguous in its lexicon. That is the `restore` command today, and it is the behaviour the keyboard work will build on. Ambiguous words such as `tala` and `ṱala` stay unchanged and are reported, not guessed.
 
-See the [text kernel](../architecture/text-kernel.md) for the rules and the [typing and keyboard survey](../research/keyboards.md) for what exists on Windows, Android and Keyman today.
+See the [text kernel](../architecture/text-kernel.md) for the rules, including the shared [key map contract](../architecture/text-kernel.md#key-map-contract) this palette follows, and the [typing and keyboard survey](../research/keyboards.md) for what exists on Windows, Android and Keyman today.

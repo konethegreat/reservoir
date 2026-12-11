@@ -1,0 +1,48 @@
+{
+  "language": "Tshivenda",
+  "bcp47": "ve",
+  "script": "Latn",
+  "normalization": "NFC",
+  "letters": [
+    {
+      "lower": "ḓ",
+      "upper": "Ḓ",
+      "fold": "d",
+      "base": "d",
+      "mark": "\u032d",
+      "mark_name": "COMBINING CIRCUMFLEX ACCENT BELOW"
+    },
+    {
+      "lower": "ḽ",
+      "upper": "Ḽ",
+      "fold": "l",
+      "base": "l",
+      "mark": "\u032d",
+      "mark_name": "COMBINING CIRCUMFLEX ACCENT BELOW"
+    },
+    {
+      "lower": "ṋ",
+      "upper": "Ṋ",
+      "fold": "n",
+      "base": "n",
+      "mark": "\u032d",
+      "mark_name": "COMBINING CIRCUMFLEX ACCENT BELOW"
+    },
+    {
+      "lower": "ṱ",
+      "upper": "Ṱ",
+      "fold": "t",
+      "base": "t",
+      "mark": "\u032d",
+      "mark_name": "COMBINING CIRCUMFLEX ACCENT BELOW"
+    },
+    {
+      "lower": "ṅ",
+      "upper": "Ṅ",
+      "fold": "n",
+      "base": "n",
+      "mark": "\u0307",
+      "mark_name": "COMBINING DOT ABOVE"
+    }
+  ]
+}

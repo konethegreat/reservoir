@@ -26,8 +26,8 @@ We did not find a published Tshivenda-specific layout in this survey. If one exi
 
 Order matters: lock the map first, then ship the smallest useful typing surface, then package native keyboards.
 
-1. **Key map contract.** Put the mapping in the text kernel documentation: five letters on a toggle or deadkey layer, ASCII fallback (`d`, `l`, `n`, `t`, `n`), and automatic restoration at word end through `restore`.
-2. **Web typing page.** A page on this docs site with a five-letter palette that inserts the composed code points, plus a note on plain typing and restoration. No install, no duplicated kernel logic.
+1. **Key map contract.** Landed in `data/keymap/tshivenda.json`: the five letters, their case pairs, combining marks and folded keys, checked against the kernel by `tests/keymap_contract.rs`. Key placement on a toggle or deadkey layer is still open.
+2. **Web typing page.** Landed at [Venda typing](../tools/typing.md): a five-letter palette that inserts the composed code points, plus a note on plain typing and restoration. No install, no duplicated kernel logic.
 3. **Keyman package.** Build a Tshivenda keyboard with the same map once it is tested with typists. Keyman is MIT-licensed and targets every desktop and mobile platform.
 4. **Flutter keyboard.** The app keyboard reuses the same map and calls `restore`. The text kernel page already records that web and Flutter integration need a new ADR before implementation.
 

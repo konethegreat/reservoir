@@ -97,6 +97,22 @@ python data/scripts/fetch_wiktionary_lexicon.py
 
 The script drops multi-word entries, affixes and single-letter lemmas and reports what it skipped. This is a seed, not a reviewed lexicon: Wiktionary senses vary in quality, so the file is useful for coverage and spellcheck experiments, not for authority.
 
+## Key map contract
+
+`data/keymap/tshivenda.json` is the single source for the five letters across every typing surface. Each entry records the lowercase and uppercase character, its base letter and combining mark, and the folded key the kernel uses:
+
+| Lower | Upper | Base and mark | Folded key |
+|---|---|---|---|
+| `ḓ` | `Ḓ` | `d` + U+032D | `d` |
+| `ḽ` | `Ḽ` | `l` + U+032D | `l` |
+| `ṋ` | `Ṋ` | `n` + U+032D | `n` |
+| `ṱ` | `Ṱ` | `t` + U+032D | `t` |
+| `ṅ` | `Ṅ` | `n` + U+0307 | `n` |
+
+`tests/keymap_contract.rs` loads the file and checks it against the kernel: every character is a single NFC code point, the uppercase form is the code point one lower, the decomposed form is the base letter plus the recorded mark, and `fold` agrees with the file for both cases. A keyboard that reads this map and a kernel that folds the same characters cannot drift apart without a test failing.
+
+The web palette at [Venda typing](../tools/typing.md) inserts the same characters directly. The [typing and keyboard survey](../research/keyboards.md) records the Keyman and Flutter steps that consume the contract next.
+
 ## Integration boundaries
 
 - **Rust core and services** link the crate.
@@ -108,7 +124,7 @@ The script drops multi-word entries, affixes and single-letter lemmas and report
 - Context-aware diacritic restoration.
 - A production lexicon or spellchecker.
 - Speech recognition, synthesis and translation.
-- A keyboard implementation. The key map is specified here; the Keyman and Flutter keyboards follow once the code points and the fold rules are locked.
+- A keyboard implementation. The key map contract above is fixed and tested; the Keyman and Flutter keyboards follow once typists agree on key placement.
 
 ## Related
 
