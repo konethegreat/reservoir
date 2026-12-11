@@ -17,5 +17,6 @@ We record significant decisions as short ADRs so they can be understood, challen
 | [0009](0009-licensing.md) | Licensing: Apache-2.0 code, CC BY 4.0 docs, per-record knowledge | Proposed |
 | [0010](0010-venda-text-kernel.md) | Tshivenda text kernel in Rust | Accepted |
 | [0011](0011-no-closed-critical-dependency.md) | No closed dependency in the language critical path | Accepted |
+| [0012](0012-rule-based-segmental-pronunciation.md) | Rule-based segmental pronunciation for Tshivenda | Accepted |
 
 "Proposed" ADRs are the project founder's working hypotheses. They become "Accepted" through the process in [GOVERNANCE.md](https://github.com/konethegreat/reservoir/blob/main/GOVERNANCE.md).

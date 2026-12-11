@@ -61,8 +61,9 @@ The crate exposes:
 - `Lexicon::from_path` and `Lexicon::from_tsv` for a one-word-per-line lexicon.
 - `Lexicon::suggest` for near matches over folded forms.
 - `restore(text, lexicon)` for the lexicon baseline, with `replaced`, `ambiguous` and `unknown` counts.
+- `pronounce(word)` for IPA phonemes and syllables, with `phonemes` and `syllables` vectors.
 
-The CLI mirrors the same operations: `normalize`, `fold`, `check`, `suggest` and `restore`.
+The CLI mirrors the same operations: `normalize`, `fold`, `phonemes`, `syllables`, `check`, `suggest` and `restore`.
 
 ## Restoration behaviour
 
@@ -113,6 +114,10 @@ The script drops multi-word entries, affixes and single-letter lemmas and report
 
 The web palette at [Venda typing](../tools/typing.md) and the [Keyman package](../tools/keyman.md) insert the same characters directly. The [typing and keyboard survey](../research/keyboards.md) records the remaining keyboard steps that consume the contract.
 
+## Pronunciation
+
+`pronounce(word)` maps the orthography to IPA phonemes and syllables. The inventory comes from Poulos 1990, is stored in `data/phonology/tshivenda.json` and is pinned to the code by tests. It covers syllabic nasals, homorganic nasal assimilation and the `h` rule, but not tone or the close and open value of `e` and `o`. Details and examples are on the [pronunciation page](phonology.md); the decision is [ADR-0012](../adr/0012-rule-based-segmental-pronunciation.md).
+
 ## Integration boundaries
 
 - **Rust core and services** link the crate.
@@ -129,6 +134,8 @@ The web palette at [Venda typing](../tools/typing.md) and the [Keyman package](.
 ## Related
 
 - [ADR-0010](../adr/0010-venda-text-kernel.md)
+- [ADR-0012](../adr/0012-rule-based-segmental-pronunciation.md)
+- [Pronunciation and syllables](phonology.md)
 - [Tshivenda language technology research](../research/tshivenda-language-technology.md)
 - [AI agents](ai-agents.md)
 - [Data model](data-model.md)

@@ -22,3 +22,5 @@ All notable changes are documented here. Format based on [Keep a Changelog](http
 - Key map contract for the five Tshivenda letters in `data/keymap/tshivenda.json`, checked against the kernel by tests
 - Keyman keyboard package in `keyboards/keyman` for Windows, macOS, Linux and web, built with `@keymanapp/kmc` and checked against the key map contract by tests
 - Keyman on-screen keyboard (`tshivenda.kvks`), compiled into `tshivenda.kvk` and bundled in the package so the Right Alt layer is visible
+- Segmental grapheme-to-phoneme module in `venda-text`: IPA letters and digraphs, syllables, syllabic nasals, homorganic assimilation and the `h` rule, pinned to `data/phonology/tshivenda.json` by tests
+- ADR-0012: rule-based segmental pronunciation, with tone and mid-vowel quality recorded as out of scope
