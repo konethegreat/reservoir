@@ -30,6 +30,10 @@ No closed service may sit in the critical path of a language capability. Concret
 
 Polytranslator is recorded as assessed and not adopted. It remains a reference for API design, not a component.
 
+## Clarification (2026-12-11)
+
+This ADR rules out closed control, not dependencies. The owner confirmed on the same day that any library or service which measurably reduces work is allowed, including the existing `unicode-normalization` dependency and future open-weight models. The tests in the Decision section stay: the core capability, its evaluation and its data path must remain open and replaceable. A dependency is a problem only when removing it would mean losing the capability, the benchmark or the licence to use our own data.
+
 ## Consequences
 
 Easier: models can change without changing the product; community data stays under our governance; the benchmark is the contract between the language layer and every future model.
