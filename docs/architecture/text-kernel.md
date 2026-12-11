@@ -85,6 +85,18 @@ The package ships two JSONL benchmarks:
 
 Both run in CI. The fixture is a test harness, not a dictionary. The first reviewed benchmark will come from NCHLT and Swivuriso text with an explicit licence and a custodian review record.
 
+## Seed lexicon
+
+`data/lexicons/wiktionary-ve.txt` holds 382 Tshivenda lemmas fetched from the English Wiktionary category `Category:Venda lemmas`, with one word per line and CC BY-SA 4.0 attribution in the header. Each word has a record in `wiktionary-ve.provenance.jsonl` with its source page, licence and fetch date. `tests/seed_lexicon.rs` loads the file through the same parser the service uses and checks that known words restore and that ambiguity stays visible.
+
+Regenerate it with Python 3 and the standard library only:
+
+```sh
+python data/scripts/fetch_wiktionary_lexicon.py
+```
+
+The script drops multi-word entries, affixes and single-letter lemmas and reports what it skipped. This is a seed, not a reviewed lexicon: Wiktionary senses vary in quality, so the file is useful for coverage and spellcheck experiments, not for authority.
+
 ## Integration boundaries
 
 - **Rust core and services** link the crate.

@@ -33,6 +33,21 @@ Rule of thumb: **taxonomy and facts about species may come from open datasets; t
 - **Open reference data** (taxonomy, safety flags, our own curation) — intended for open licence ([licensing](../legal/licensing.md)).
 - **Language data** (audio, text) — only released as datasets for records with `ai_use = training_allowed`, with community approval.
 
+## Language API survey (December 2026)
+
+We reviewed the [public-apis](https://github.com/public-apis/public-apis) catalogue for services that could help the language layer. Only services that add a verified capability are adopted, and every adopted source keeps its licence and URL next to the data.
+
+| Service | What we verified | Decision |
+|---|---|---|
+| [Wiktionary](https://en.wiktionary.org/w/api.php) | `Category:Venda lemmas` holds 403 pages; after dropping affixes (`lu-`, `ma-`) and single-letter lemmas, 382 single words remain. No key, CC BY-SA 4.0. | **Adopted** as the seed lexicon. Pipeline in `data/scripts/fetch_wiktionary_lexicon.py`, output in `data/lexicons/`. |
+| [Wikidata](https://www.wikidata.org/w/api.php) | A SPARQL count returns 8 lexemes with language Venda (Q32704). CC0. | Not adopted yet. Too small, but it is the cleanest licence if it grows. |
+| [iNaturalist](https://api.inaturalist.org/v1/docs/) | The API accepts `locale=ve` and returns taxa, but the payload carries only `english_common_name`; no Venda common names surfaced. Per-record photo licences vary. | Not a name source. Useful for observations and photos under their own licences. |
+| [GBIF](https://www.gbif.org/developer/summary) | `/species/{key}/vernacularNames` returned no entries for the taxon we tested. Vernacular coverage is per taxon and cannot be assumed. | Check per taxon before claiming a Venda name. |
+| [LibreTranslate](https://libretranslate.com/docs) | 17 languages listed, Venda not among them. Self-hostable, no key required for the public instance. | Not adopted for Venda translation. Kept as a reference for the API shape. |
+| Closed translation and language-detection APIs | Paid keys, no verified Venda quality, community text would leave our infrastructure. | Rejected under [ADR-0011](../adr/0011-no-closed-critical-dependency.md). |
+
+Regenerate the seed lexicon with `python data/scripts/fetch_wiktionary_lexicon.py`. The script is standard-library-only, follows the MediaWiki continuation token, normalizes to NFC, and writes one comment-headed lexicon plus one provenance record per word.
+
 ## Gaps to research
 
 - Exact licence on the SANBI checklist and e-Flora

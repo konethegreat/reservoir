@@ -14,7 +14,15 @@ Rust library and CLI for Tshivenda text handling. This is the first layer of the
 
 - Context-aware diacritic restoration. The current baseline is lexicon lookup only, and ambiguous words are left unchanged and reported.
 - Speech, translation or text generation.
-- A production vocabulary. The files under `benchmarks/` are test vectors, not a reviewed lexicon.
+- A reviewed production vocabulary. `benchmarks/` and `../../data/lexicons/` are a test fixture and a Wiktionary seed respectively.
+
+## Seed lexicon
+
+`data/lexicons/wiktionary-ve.txt` contains 382 Venda lemmas fetched from English Wiktionary under CC BY-SA 4.0, with per-word provenance in the matching `.provenance.jsonl` file. Regenerate it with:
+
+```sh
+python data/scripts/fetch_wiktionary_lexicon.py
+```
 
 ## Usage
 

@@ -9,6 +9,7 @@ Goal: give Tshivenda a working text and speech layer before the plant app depend
 - [x] 2026 language technology research and landscape
 - [x] Text kernel v0: normalization, folding, tokenization, lexicon, restoration baseline and CLI
 - [x] Orthography and restoration benchmark v0
+- [x] Seed lexicon from open data: 382 Wiktionary lemmas with per-word provenance
 - [ ] Keyboard and spellcheck integration
 - [ ] Public benchmark v1 with custodian review
 - [ ] Fine-tuned Tshivenda recogniser and open voice
