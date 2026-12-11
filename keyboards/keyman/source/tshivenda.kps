@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <System>
+    <KeymanDeveloperVersion>18.0.255.0</KeymanDeveloperVersion>
+    <FileVersion>7.0</FileVersion>
+  </System>
+  <Options>
+    <ExecuteProgram></ExecuteProgram>
+    <ReadMeFile>readme.htm</ReadMeFile>
+    <WelcomeFile>welcome.htm</WelcomeFile>
+    <MSIFileName></MSIFileName>
+    <MSIOptions></MSIOptions>
+  </Options>
+  <Info>
+    <Name URL="">Tshivenda</Name>
+    <Version URL="">0.1</Version>
+    <Copyright URL="">Copyright 2026 Reservoir contributors</Copyright>
+    <Description URL="">Adds the five Tshivenda letters to a standard keyboard on Windows, macOS, Linux and the web.</Description>
+    <Author URL="">Reservoir contributors</Author>
+  </Info>
+  <Files>
+    <File>
+      <Name>readme.htm</Name>
+      <Description>File readme.htm</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.htm</FileType>
+    </File>
+    <File>
+      <Name>welcome.htm</Name>
+      <Description>File welcome.htm</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.htm</FileType>
+    </File>
+    <File>
+      <Name>..\build\tshivenda.kmx</Name>
+      <Description>Keyboard Tshivenda</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.kmx</FileType>
+    </File>
+  </Files>
+  <Keyboards>
+    <Keyboard>
+      <Name>Tshivenda</Name>
+      <ID>tshivenda</ID>
+      <Version>0.1</Version>
+      <Languages>
+        <Language ID="ve">Tshivenda</Language>
+      </Languages>
+    </Keyboard>
+  </Keyboards>
+</Package>

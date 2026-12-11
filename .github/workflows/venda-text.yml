@@ -3,9 +3,9 @@ name: venda-text
 on:
   push:
     branches: [main]
-    paths: ['packages/venda-text/**', '.github/workflows/venda-text.yml']
+    paths: ['packages/venda-text/**', 'keyboards/**', 'data/keymap/**', '.github/workflows/venda-text.yml']
   pull_request:
-    paths: ['packages/venda-text/**', '.github/workflows/venda-text.yml']
+    paths: ['packages/venda-text/**', 'keyboards/**', 'data/keymap/**', '.github/workflows/venda-text.yml']
 
 permissions:
   contents: read
@@ -32,3 +32,18 @@ jobs:
       - run: cargo fmt --check
       - run: cargo clippy --all-targets -- -D warnings
       - run: cargo test
+
+  keyman:
+    name: Build Keyman package
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: keyboards/keyman
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: mkdir -p build
+      - run: npx --yes @keymanapp/kmc@18.0.255 build -o build/tshivenda.kmx source/tshivenda.kmn
+      - run: npx --yes @keymanapp/kmc@18.0.255 build -o build/tshivenda.kmp source/tshivenda.kps

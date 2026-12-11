@@ -1,0 +1,31 @@
+c Tshivenda (ve) keyboard for Keyman
+c The ten characters below come from data/keymap/tshivenda.json.
+c tests/keyman_keyboard.rs checks that this source matches the contract.
+
+store(&VERSION) '10.0'
+store(&NAME) 'Tshivenda'
+store(&COPYRIGHT) 'Copyright 2026 Reservoir contributors'
+store(&KEYBOARDVERSION) '0.1'
+store(&TARGETS) 'windows macosx linux web'
+store(&MESSAGE) 'Tshivenda letters on Right Alt'
+
+begin Unicode > use(main)
+
+group(main) using keys
+
+c Lowercase letters: Right Alt plus the base letter
++ [RALT K_D] > 'ḓ'
++ [RALT K_L] > 'ḽ'
++ [RALT K_N] > 'ṋ'
++ [RALT K_T] > 'ṱ'
+
+c Uppercase letters: Right Alt plus Shift plus the base letter
++ [RALT SHIFT K_D] > 'Ḓ'
++ [RALT SHIFT K_L] > 'Ḽ'
++ [RALT SHIFT K_N] > 'Ṋ'
++ [RALT SHIFT K_T] > 'Ṱ'
+
+c Dot above letters: Right Alt plus apostrophe, then n or N
++ [RALT K_QUOTE] > dk(dotabove)
+dk(dotabove) + [K_N] > 'ṅ'
+dk(dotabove) + [SHIFT K_N] > 'Ṅ'
