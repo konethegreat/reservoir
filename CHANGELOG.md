@@ -19,3 +19,4 @@ All notable changes are documented here. Format based on [Keep a Changelog](http
 - December 2026 language API survey covering Wiktionary, Wikidata lexemes, iNaturalist, GBIF and LibreTranslate
 - Tshivenda typing and keyboard survey: existing tools, what they miss, and the build order
 - Web typing page with a five-letter Tshivenda palette and copy to clipboard, published with the docs site
+- Key map contract for the five Tshivenda letters in `data/keymap/tshivenda.json`, checked against the kernel by tests
