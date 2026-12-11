@@ -8,6 +8,7 @@ store(&COPYRIGHT) 'Copyright 2026 Reservoir contributors'
 store(&KEYBOARDVERSION) '0.1'
 store(&TARGETS) 'windows macosx linux web'
 store(&MESSAGE) 'Tshivenda letters on Right Alt'
+store(&VISUALKEYBOARD) 'tshivenda.kvks'
 
 begin Unicode > use(main)
 

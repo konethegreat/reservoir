@@ -27,6 +27,8 @@ The package is associated with the Tshivenda language tag `ve`.
 
 On a Mac, Right Alt is the Right Option key. Every other key types normally. Each rule inserts the composed Unicode character, so the output is already NFC-normalized.
 
+The package ships an on-screen keyboard. Open it from the Keyman menu and hold Right Alt to see where the five letters sit, so you do not have to memorise the table.
+
 ## What it does not do
 
 - It does not restore a plain spelling. Typing `divha` stays `divha`; the [text kernel](../architecture/text-kernel.md) offers `restore` separately.
@@ -34,4 +36,4 @@ On a Mac, Right Alt is the Right Option key. Every other key types normally. Eac
 
 ## For contributors
 
-The keyboard source is `keyboards/keyman/source/tshivenda.kmn`. Its ten outputs must match the shared [key map contract](../architecture/text-kernel.md#key-map-contract) in `data/keymap/tshivenda.json`; `packages/venda-text/tests/keyman_keyboard.rs` fails if they drift. Windows, macOS, Linux and web are compiled; a mobile touch layout and typist testing for key placement come next, as the [keyboard survey](../research/keyboards.md) records.
+The keyboard source is `keyboards/keyman/source/tshivenda.kmn` and the on-screen keyboard is `keyboards/keyman/source/tshivenda.kvks`. Their outputs must match the shared [key map contract](../architecture/text-kernel.md#key-map-contract) in `data/keymap/tshivenda.json`; `packages/venda-text/tests/keyman_keyboard.rs` fails if they drift. Windows, macOS, Linux and web are compiled; a mobile touch layout and typist testing for key placement come next, as the [keyboard survey](../research/keyboards.md) records.
