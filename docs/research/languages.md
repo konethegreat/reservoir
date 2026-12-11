@@ -19,13 +19,16 @@ Plant names, kinship terms, ritual vocabulary and proverbs often have **no equiv
 | **Setswana** | Common Voice 25.0 has a small Setswana dataset (~5 h, 17 speakers); covered by Sunbird Whisper adaptation |
 | **Sesotho** | SADiLaR morphological annotations exist; NLP/ASR coverage appears thinner |
 | **isiNdebele, siSwati** | Some NWU/SADiLaR annotation work for the Nguni languages; otherwise sparse **(verify)** |
-| **Sepedi, Tshivenda, Xitsonga** | Appear least covered in the sources surveyed — **priority for data collection and for avoiding over-reliance on generic models** **(verify)** |
+| **Sepedi** | Still thin in the sources surveyed; the priority for data collection and for avoiding over-reliance on generic models **(verify)** |
+| **Xitsonga** | The 2026 Swivuriso corpus adds about 500 hours of speech under CC BY 4.0; text and speech tooling still need work **(verify)** |
+| **Tshivenda** | The 2026 Swivuriso corpus adds about 251 hours of speech under CC BY 4.0 (about 104 speakers); NCHLT adds about 56 hours; Common Voice is effectively empty; no open TTS voice was found; MzansiLM and Zabantu-XLM-R provide small text baselines. The practical gaps are orthography tooling, domain vocabulary, an open voice and a public benchmark. See [Tshivenda language technology](tshivenda-language-technology.md). |
 | **SASL** | Separate modality; requires video/sign-recognition research and Deaf community leadership |
 | **Khoi & San languages** | Very small speaker populations, some critically endangered; require community-led, non-extractive approaches |
 
 Key external resources:
 
 - [SADiLaR](https://www.sadilar.org/) — national digital language resource centre; catalogue freely available for research
+- [Swivuriso / African Next Voices](https://huggingface.co/datasets/dsfsi-anv/za-african-next-voices) - 3,000-hour South African speech corpus (2026), CC BY 4.0, includes Tshivenda
 - [Masakhane](https://www.masakhane.io/) — grassroots African NLP research community
 - [Lelapa AI](https://lelapa.ai/) — InkubaLM (0.4B, isiZulu/isiXhosa/Swahili/Yoruba/Hausa) and Vulavula speech/text services
 - [MzansiText and MzansiLM](https://arxiv.org/pdf/2603.20732) — open corpus and decoder-only model for South African languages (2026)
