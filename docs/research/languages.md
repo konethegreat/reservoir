@@ -33,7 +33,28 @@ Key external resources:
 - [Lelapa AI](https://lelapa.ai/) — InkubaLM (0.4B, isiZulu/isiXhosa/Swahili/Yoruba/Hausa) and Vulavula speech/text services
 - [MzansiText and MzansiLM](https://arxiv.org/pdf/2603.20732) — open corpus and decoder-only model for South African languages (2026)
 - [Mozilla Common Voice](https://commonvoice.mozilla.org/) — open speech datasets (coverage varies by language and release)
-- [Sunbird AI Whisper adaptation](https://salt.sunbird.ai/models/asr-whisper-51-african-languages/) — ASR for 51 African languages incl. Afrikaans, Tswana, Xhosa, Zulu
+- [Sunbird AI Whisper adaptation](https://salt.sunbird.ai/models/asr-whisper-51-african-languages/): ASR for 51 African languages incl. Afrikaans, Tswana, Xhosa, Zulu
+
+## Vendor and open-model assessment (December 2026)
+
+Polytranslator was suggested as a possible translation API. Its public language endpoint ([`/api/v1/languages`](https://www.polytranslator.com/api/v1/languages)) lists `ven_Latn` as "Venda" with `low_resource: true`, so the language is genuinely offered. Text costs 1 credit per 1,000 characters on the Fast tier and 3 on Advanced, with prepaid packs from $9.99 for 300 credits.
+
+It is still not adopted. It is a closed hosted service with no self-hosting or offline option. Its [privacy policy](https://www.polytranslator.com/privacy/) (13 October 2026) says uploaded files and translations are stored indefinitely and that deleting an account does not delete stored files, while its API documentation says files are retained for 30 days. That contradiction alone rules it out for community material. The decision is recorded in [ADR-0011](../adr/0011-no-closed-critical-dependency.md).
+
+Open coverage, verified from the sources below:
+
+| Option | Venda coverage | Licence | Role |
+|---|---|---|---|
+| NLLB-200 | No. `ven_Latn` is absent from the FLORES-200 table; `vec_Latn` is Venetian, not Venda. | CC BY-NC 4.0 (600M card) | Not covered out of the box |
+| M2M-100 | No. The 100-language list has no `ven`. | Not stated on the model card | Not covered out of the box |
+| MADLAD-400 | Corpus includes `ve` (about 79.4K clean sentences). Translation target support is not stated. | Apache 2.0 | Best open lead for a fine-tune |
+| MzansiLM 125M | Yes, pretrained on MzansiText including `ven`. It is a base language model, not a translator. | Apache 2.0 | Open South African base model |
+| InkubaLM 0.4B | No | CC BY-NC 4.0 | Not applicable |
+| MMS-TTS, Piper, XTTS-v2 | No open Venda voice found | Varies | Train a voice from recorded speech |
+
+Sources: [FLORES-200 table](https://github.com/facebookresearch/flores/blob/main/flores200/README.md), [MADLAD-400-3B](https://huggingface.co/google/madlad400-3b-mt), [MzansiLM-125M](https://huggingface.co/uctnlp/mzansilm-125m), [MMS-TTS](https://huggingface.co/facebook/mms-tts), [Piper voices](https://github.com/rhasspy/piper/blob/master/VOICES.md), [XTTS-v2](https://huggingface.co/coqui/XTTS-v2).
+
+Translation quality for Venda is untested in every open option above. Any model output needs native-speaker review against a public benchmark before it ships.
 
 ## Implications
 

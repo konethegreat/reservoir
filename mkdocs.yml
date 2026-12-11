@@ -73,6 +73,7 @@ nav:
       - "0008 Sovereignty model": adr/0008-knowledge-sovereignty-model.md
       - "0009 Licensing": adr/0009-licensing.md
       - "0010 Venda text kernel": adr/0010-venda-text-kernel.md
+      - "0011 No closed critical dependency": adr/0011-no-closed-critical-dependency.md
   - Product:
       - MVP scope: product/mvp-scope.md
       - User journeys: product/user-journeys.md

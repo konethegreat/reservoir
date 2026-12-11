@@ -26,18 +26,22 @@ No ads. No paywalls on knowledge. No selling or brokering of user or community d
 
 Every language is presented in its own orthography, reviewed by its own speakers. Low-resource languages get priority and investment, not an "also available in…" afterthought. Machine translation is a draft for a human custodian, never the final word.
 
-## 7. Offline by default, light by design
+## 7. Open tooling, no closed critical path
+
+The parts that turn a language into a working product, such as orthography, spelling, search and evaluation, are built and owned here under an open licence. A closed service must never sit between a community and its own language: no paid API in the critical path, and no vendor that can change the terms or the price of the core capability. Open-weight models are welcome behind replaceable interfaces. See [ADR-0011](../adr/0011-no-closed-critical-dependency.md).
+
+## 8. Offline by default, light by design
 
 Built for 2–3 GB Android phones, patchy coverage and expensive data. Core features work without a connection. Heavy features degrade gracefully.
 
-## 8. Protect the living things too
+## 9. Protect the living things too
 
 Locations of harvest-sensitive, threatened or protected species are obscured. The project promotes sustainable harvesting and conservation, never over-collection.
 
-## 9. Openness with care
+## 10. Openness with care
 
 Code, schemas, docs and decisions are open. Community knowledge is **open only where its holders choose**; "open by default" does not apply to other people's heritage.
 
-## 10. Build slowly where it matters
+## 11. Build slowly where it matters
 
 Speed is fine for UI. For consent, safety and attribution we move deliberately, with the right people in the room.
