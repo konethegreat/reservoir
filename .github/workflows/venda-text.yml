@@ -1,0 +1,34 @@
+name: venda-text
+
+on:
+  push:
+    branches: [main]
+    paths: ['packages/venda-text/**', '.github/workflows/venda-text.yml']
+  pull_request:
+    paths: ['packages/venda-text/**', '.github/workflows/venda-text.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: venda-text-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Format, lint and test
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: packages/venda-text
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: packages/venda-text
+      - run: cargo fmt --check
+      - run: cargo clippy --all-targets -- -D warnings
+      - run: cargo test
