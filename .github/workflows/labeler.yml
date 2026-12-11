@@ -1,7 +1,7 @@
 name: Label pull requests
 
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened]
 
 permissions:
@@ -12,8 +12,9 @@ jobs:
   label:
     runs-on: ubuntu-latest
     steps:
-      # pull_request_target runs with write permissions: this job only reads the
-      # labeler config from the base branch and never checks out PR code.
+      # pull_request_target is blocked by default on public repositories.
+      # This job never checks out pull request code; the action reads the
+      # changed files through the API and applies labels.
       - uses: actions/labeler@v7
         with:
           sync-labels: true
