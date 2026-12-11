@@ -28,7 +28,7 @@ Order matters: lock the map first, then ship the smallest useful typing surface,
 
 1. **Key map contract.** Landed in `data/keymap/tshivenda.json`: the five letters, their case pairs, combining marks and folded keys, checked against the kernel by `tests/keymap_contract.rs`. Key placement on a toggle or deadkey layer is still open.
 2. **Web typing page.** Landed at [Venda typing](../tools/typing.md): a five-letter palette that inserts the composed code points, plus a note on plain typing and restoration. No install, no duplicated kernel logic.
-3. **Keyman package.** Landed for Windows, macOS, Linux and web in `keyboards/keyman`: Right Alt plus the base letter for the circumflex letters, and Right Alt plus apostrophe then N for the dot above. The package builds with `@keymanapp/kmc`. A phone touch layout is next, once typists agree on placement.
+3. **Keyman package.** Landed for Windows, macOS, Linux and web in `keyboards/keyman`: Right Alt plus the base letter for the circumflex letters, and Right Alt plus apostrophe then N for the dot above. The package builds with `@keymanapp/kmc` and ships an on-screen keyboard (`tshivenda.kvks`) so the hidden layer is discoverable. A phone touch layout is next, once typists agree on placement.
 4. **Flutter keyboard.** The app keyboard reuses the same map and calls `restore`. The text kernel page already records that web and Flutter integration need a new ADR before implementation.
 
 ## Open questions

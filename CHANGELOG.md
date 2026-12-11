@@ -21,3 +21,4 @@ All notable changes are documented here. Format based on [Keep a Changelog](http
 - Web typing page with a five-letter Tshivenda palette and copy to clipboard, published with the docs site
 - Key map contract for the five Tshivenda letters in `data/keymap/tshivenda.json`, checked against the kernel by tests
 - Keyman keyboard package in `keyboards/keyman` for Windows, macOS, Linux and web, built with `@keymanapp/kmc` and checked against the key map contract by tests
+- Keyman on-screen keyboard (`tshivenda.kvks`), compiled into `tshivenda.kvk` and bundled in the package so the Right Alt layer is visible

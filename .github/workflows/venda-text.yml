@@ -44,6 +44,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: mkdir -p build
-      - run: npx --yes @keymanapp/kmc@18.0.255 build -o build/tshivenda.kmx source/tshivenda.kmn
-      - run: npx --yes @keymanapp/kmc@18.0.255 build -o build/tshivenda.kmp source/tshivenda.kps
+      - run: npx --yes @keymanapp/kmc@18.0.255 build tshivenda.kpj
+      - run: test -f build/tshivenda.kmp && test -f build/tshivenda.kvk

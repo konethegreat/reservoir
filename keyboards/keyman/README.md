@@ -19,16 +19,17 @@ A Keyman keyboard that adds the five Tshivenda letters to a standard keyboard. I
 
 On a Mac, Right Alt is the Right Option key. Rules without Right Alt are not captured, so the keyboard leaves normal typing alone.
 
+The package includes an on-screen keyboard. Open it from the Keyman menu and hold Right Alt (Right Option on a Mac) to see the letter layer, so new typists can find the five letters without memorising the table.
+
 ## Build
 
-Requires Node.js and the Keyman compiler. Tested with `@keymanapp/kmc` 18.0.255.
+Requires Node.js and the Keyman compiler. Tested with `@keymanapp/kmc` 18.0.255. Run the build from this folder so the project can find its `source/` files:
 
 ```sh
-npx --yes @keymanapp/kmc build -o build/tshivenda.kmx source/tshivenda.kmn
-npx --yes @keymanapp/kmc build -o build/tshivenda.kmp source/tshivenda.kps
+npx --yes @keymanapp/kmc build tshivenda.kpj
 ```
 
-`build/tshivenda.kmp` is the installable package. `build/tshivenda.js` is the KeymanWeb build. Both land in the git-ignored `build/` folder.
+`build/tshivenda.kmp` is the installable package. `build/tshivenda.js` is the KeymanWeb build and `build/tshivenda.kvk` is the on-screen keyboard. All land in the git-ignored `build/` folder. The `.kpj` must sit next to `source/`, not inside it, or the compiler cannot find the package file.
 
 ## Install
 
@@ -36,7 +37,7 @@ Open `build/tshivenda.kmp` with Keyman, or share it with a Keyman user. The pack
 
 ## Scope
 
-- Desktop and web targets only for now. A phone touch layout is a separate unit, because key placement and long-press behaviour need typist testing first.
+- Desktop and web targets only for now. A phone touch layout is a separate unit, because key placement and long-press behaviour need typist testing first. The on-screen keyboard covers desktop users.
 - The keyboard inserts characters. It does not restore plain spellings; that stays with the `restore` command in `venda-text`.
 
-`packages/venda-text/tests/keyman_keyboard.rs` checks every output in `source/tshivenda.kmn` against `data/keymap/tshivenda.json`, so the keyboard and the kernel cannot drift apart without a failing test.
+`packages/venda-text/tests/keyman_keyboard.rs` checks every output in `source/tshivenda.kmn` and every key in `source/tshivenda.kvks` against `data/keymap/tshivenda.json`, so the keyboard, the on-screen keyboard and the kernel cannot drift apart without a failing test.

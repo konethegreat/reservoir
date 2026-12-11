@@ -111,7 +111,7 @@ The script drops multi-word entries, affixes and single-letter lemmas and report
 
 `tests/keymap_contract.rs` loads the file and checks it against the kernel: every character is a single NFC code point, the uppercase form is the code point one lower, the decomposed form is the base letter plus the recorded mark, and `fold` agrees with the file for both cases. A keyboard that reads this map and a kernel that folds the same characters cannot drift apart without a test failing.
 
-The web palette at [Venda typing](../tools/typing.md) inserts the same characters directly. The [typing and keyboard survey](../research/keyboards.md) records the Keyman and Flutter steps that consume the contract next.
+The web palette at [Venda typing](../tools/typing.md) and the [Keyman package](../tools/keyman.md) insert the same characters directly. The [typing and keyboard survey](../research/keyboards.md) records the remaining keyboard steps that consume the contract.
 
 ## Integration boundaries
 
@@ -124,7 +124,7 @@ The web palette at [Venda typing](../tools/typing.md) inserts the same character
 - Context-aware diacritic restoration.
 - A production lexicon or spellchecker.
 - Speech recognition, synthesis and translation.
-- A keyboard implementation. The key map contract above is fixed and tested; the Keyman and Flutter keyboards follow once typists agree on key placement.
+- A phone touch keyboard. The key map contract above is fixed and tested and the desktop Keyman keyboard consumes it; the touch layout and the Flutter keyboard follow once typists agree on placement.
 
 ## Related
 

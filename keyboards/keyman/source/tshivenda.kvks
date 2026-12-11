@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<visualkeyboard>
+  <header>
+    <version>10.0</version>
+    <kbdname>tshivenda</kbdname>
+  </header>
+  <encoding name="unicode" fontname="Arial" fontsize="-12">
+    <layer shift="RA">
+      <key vkey="K_D">ḓ</key>
+      <key vkey="K_L">ḽ</key>
+      <key vkey="K_N">ṋ</key>
+      <key vkey="K_T">ṱ</key>
+      <key vkey="K_QUOTE">◌̇</key>
+    </layer>
+    <layer shift="SRA">
+      <key vkey="K_D">Ḓ</key>
+      <key vkey="K_L">Ḽ</key>
+      <key vkey="K_N">Ṋ</key>
+      <key vkey="K_T">Ṱ</key>
+    </layer>
+  </encoding>
+</visualkeyboard>
