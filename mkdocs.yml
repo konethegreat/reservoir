@@ -6,6 +6,12 @@ repo_name: konethegreat/reservoir
 edit_uri: edit/main/docs/
 docs_dir: docs
 
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/typing.js
+
 theme:
   name: material
   palette:
@@ -78,6 +84,8 @@ nav:
   - Product:
       - MVP scope: product/mvp-scope.md
       - User journeys: product/user-journeys.md
+  - Tools:
+      - Venda typing: tools/typing.md
   - Community:
       - Language custodians: community/language-custodians.md
   - Legal:
