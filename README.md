@@ -58,6 +58,7 @@ South Africa's 12 official languages â€” including South African Sign Language â
 4. **Safety over cleverness.** Plants can heal and plants can kill. Look-alikes and toxicity are surfaced loudly.
 5. **Offline by default.** Built for the phones and data costs South Africans actually have.
 6. **Protect the plants, too.** Harvest-sensitive species have their locations obscured.
+7. **No closed dependency.** The core language tools are ours, open and replaceable. No paid API sits between a community and its language.
 
 Read the full set in [`docs/vision/principles.md`](docs/vision/principles.md).
 
