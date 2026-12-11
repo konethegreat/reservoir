@@ -1,7 +1,7 @@
 use std::io::{self, Read};
 use std::process::ExitCode;
 
-use venda_text::{Lexicon, fold, normalize, restore};
+use venda_text::{Lexicon, fold, normalize, pronounce, restore};
 
 fn main() -> ExitCode {
     match run(std::env::args().skip(1).collect()) {
@@ -36,6 +36,18 @@ fn run(args: Vec<String>) -> Result<u8, String> {
         "fold" => {
             let text = read_text(&args[1..])?;
             println!("{}", fold(&text));
+            Ok(0)
+        }
+        "phonemes" => {
+            let text = read_text(&args[1..])?;
+            let result = pronounce(&text).map_err(|error| error.to_string())?;
+            println!("{}", result.phonemes.join(" "));
+            Ok(0)
+        }
+        "syllables" => {
+            let text = read_text(&args[1..])?;
+            let result = pronounce(&text).map_err(|error| error.to_string())?;
+            println!("{}", result.syllables.join("-"));
             Ok(0)
         }
         "check" => {
@@ -84,6 +96,8 @@ fn usage() -> String {
 Usage:
   venda-text normalize <text>
   venda-text fold <text>
+  venda-text phonemes <word>
+  venda-text syllables <word>
   venda-text check --lexicon <file> <word>
   venda-text suggest --lexicon <file> <word>
   venda-text restore --lexicon <file> <text>

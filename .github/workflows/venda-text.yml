@@ -3,9 +3,9 @@ name: venda-text
 on:
   push:
     branches: [main]
-    paths: ['packages/venda-text/**', 'keyboards/**', 'data/keymap/**', '.github/workflows/venda-text.yml']
+    paths: ['packages/venda-text/**', 'keyboards/**', 'data/keymap/**', 'data/phonology/**', '.github/workflows/venda-text.yml']
   pull_request:
-    paths: ['packages/venda-text/**', 'keyboards/**', 'data/keymap/**', '.github/workflows/venda-text.yml']
+    paths: ['packages/venda-text/**', 'keyboards/**', 'data/keymap/**', 'data/phonology/**', '.github/workflows/venda-text.yml']
 
 permissions:
   contents: read
