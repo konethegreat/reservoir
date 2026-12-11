@@ -8,7 +8,7 @@
 
 The language layer is the foundation of Reservoir. If a paid, closed API sits at its center, four things follow: community recordings and documents leave our control, pricing and terms can change without notice, the service can disappear, and the project cannot honestly claim to own the path that turns Tshivenda text into search, spelling, speech or translation.
 
-A paid document translation API, Polytranslator, was suggested during review. Its developer page describes a 475-language document API sold in prepaid credits, with no subscription. It is closed, it is not self-hostable, and every document sent to it leaves our infrastructure. Even where the output is good, that shape is wrong for a project whose first principle is that knowledge belongs to its holders.
+A paid document translation API, Polytranslator, was suggested during review. Its developer page describes a 475-language document API sold in prepaid credits, with no subscription. It does list Venda (`ven_Latn`), but it is closed, it is not self-hostable, and every document sent to it leaves our infrastructure. Its privacy policy also says uploads are stored indefinitely while its API documentation says 30 days. Even where the output is good, that shape is wrong for a project whose first principle is that knowledge belongs to its holders.
 
 At the same time, "no dependency" cannot mean writing every layer from scratch. The text kernel already depends on the Rust standard library and `unicode-normalization`. The rule cannot be zero libraries. It has to be zero closed control over the core capability.
 
