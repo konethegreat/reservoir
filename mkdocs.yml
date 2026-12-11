@@ -52,6 +52,7 @@ nav:
       - Data sources: research/data-sources.md
       - Technology: research/tech-stack-research.md
       - Legal and ethics: research/legal-and-ethics.md
+      - Typing and keyboards: research/keyboards.md
   - Architecture:
       - Overview: architecture/overview.md
       - Data model: architecture/data-model.md
