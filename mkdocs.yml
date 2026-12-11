@@ -48,6 +48,7 @@ nav:
   - Research:
       - Landscape: research/landscape.md
       - Languages: research/languages.md
+      - Tshivenda language technology: research/tshivenda-language-technology.md
       - Data sources: research/data-sources.md
       - Technology: research/tech-stack-research.md
       - Legal and ethics: research/legal-and-ethics.md
@@ -59,6 +60,7 @@ nav:
       - AI agents: architecture/ai-agents.md
       - Plant identification: architecture/plant-identification.md
       - Offline and sync: architecture/offline-sync.md
+      - Text kernel: architecture/text-kernel.md
   - Decisions (ADRs):
       - Index: adr/README.md
       - "0001 Record decisions": adr/0001-record-architecture-decisions.md
@@ -70,6 +72,7 @@ nav:
       - "0007 Offline sync": adr/0007-offline-first-sqlite-sync.md
       - "0008 Sovereignty model": adr/0008-knowledge-sovereignty-model.md
       - "0009 Licensing": adr/0009-licensing.md
+      - "0010 Venda text kernel": adr/0010-venda-text-kernel.md
       - "0011 No closed critical dependency": adr/0011-no-closed-critical-dependency.md
   - Product:
       - MVP scope: product/mvp-scope.md

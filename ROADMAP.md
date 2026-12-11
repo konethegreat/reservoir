@@ -1,8 +1,21 @@
 # Roadmap
 
-Reservoir is in **Phase 0**. Phases are ordered by dependency, not by date — we publish milestones on the [GitHub milestones page](https://github.com/konethegreat/reservoir/milestones) as capacity becomes clear.
+Reservoir is in **Phase 0**, with the Tshivenda language foundation as the current build focus. Phases are ordered by dependency, not by date. We publish milestones on the [GitHub milestones page](https://github.com/konethegreat/reservoir/milestones) as capacity becomes clear.
 
-## Phase 0 — Foundation *(current)*
+## Language foundation: Tshivenda first *(current focus)*
+
+Goal: give Tshivenda a working text and speech layer before the plant app depends on it.
+
+- [x] 2026 language technology research and landscape
+- [x] Text kernel v0: normalization, folding, tokenization, lexicon, restoration baseline and CLI
+- [x] Orthography and restoration benchmark v0
+- [ ] Keyboard and spellcheck integration
+- [ ] Public benchmark v1 with custodian review
+- [ ] Fine-tuned Tshivenda recogniser and open voice
+
+This track runs alongside Phase 0 and feeds the language features in Phase 1 and Phase 2.
+
+## Phase 0 - Foundation
 
 Goal: a project other people can trust and join.
 

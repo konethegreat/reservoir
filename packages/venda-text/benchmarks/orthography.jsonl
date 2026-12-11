@@ -1,0 +1,8 @@
+{"id":"nfc-d-circumflex-below","input":"d\u032divha","normalized":"ḓivha","folded":"divha","note":"decomposed circumflex below composes to U+1E13"}
+{"id":"nfc-l-circumflex-below","input":"l\u032da","normalized":"ḽa","folded":"la","note":"decomposed circumflex below composes to U+1E3D"}
+{"id":"nfc-n-circumflex-below","input":"n\u032dwa","normalized":"ṋwa","folded":"nwa","note":"decomposed circumflex below composes to U+1E4B"}
+{"id":"nfc-t-circumflex-below","input":"mut\u032da","normalized":"muṱa","folded":"muta","note":"decomposed circumflex below composes to U+1E71"}
+{"id":"nfc-n-dot-above","input":"n\u0307we","normalized":"ṅwe","folded":"nwe","note":"decomposed dot above composes to U+1E45"}
+{"id":"uppercase","input":"D\u032dIVHA","normalized":"ḒIVHA","folded":"divha","note":"uppercase letters compose and fold"}
+{"id":"whitespace","input":"  Ndi \t a \n ni  funa ","normalized":"Ndi a ni funa","folded":"ndi a ni funa","note":"trim and collapse whitespace"}
+{"id":"punctuation","input":"Vho-vho, ndi a ni funa!","normalized":"Vho-vho, ndi a ni funa!","folded":"vho-vho, ndi a ni funa!","note":"punctuation is preserved, case is folded"}

@@ -1,0 +1,10 @@
+{"id":"single-d","input":"divha","restored":"ḓivha","replaced":1,"ambiguous":0,"unknown":0}
+{"id":"single-l","input":"la","restored":"ḽa","replaced":1,"ambiguous":0,"unknown":0}
+{"id":"single-n-circumflex","input":"nwa","restored":"ṋwa","replaced":1,"ambiguous":0,"unknown":0}
+{"id":"single-t","input":"muta","restored":"muṱa","replaced":1,"ambiguous":0,"unknown":0}
+{"id":"single-n-dot","input":"nwe","restored":"ṅwe","replaced":1,"ambiguous":0,"unknown":0}
+{"id":"uppercase","input":"DIVHA","restored":"ḒIVHA","replaced":1,"ambiguous":0,"unknown":0}
+{"id":"title-case","input":"Divha","restored":"Ḓivha","replaced":1,"ambiguous":0,"unknown":0}
+{"id":"sentence","input":"Ndi a divha, vho-vho!","restored":"Ndi a ḓivha, vho-vho!","replaced":1,"ambiguous":0,"unknown":0}
+{"id":"already-correct","input":"Ndi a ḓivha","restored":"Ndi a ḓivha","replaced":0,"ambiguous":0,"unknown":0}
+{"id":"unknown","input":"xyz","restored":"xyz","replaced":0,"ambiguous":0,"unknown":1}

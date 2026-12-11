@@ -99,6 +99,7 @@ A deliberately **polyglot** stack — each language where it is strongest. All o
 | Layer | Choice | Why |
 |---|---|---|
 | Core API & sync | **Rust** (axum, sqlx) | Fast, memory-safe, tiny footprint — cheap to host in a funding-constrained project. |
+| Text kernel | **Rust** (`packages/venda-text`) | One definition of Tshivenda spelling for search, keyboards, agents and evaluation. |
 | Intelligence / agents | **Python** | The ML ecosystem lives here. Kept behind a clean service boundary. |
 | Mobile | **Flutter / Dart** *(pending benchmark spike)* | One codebase, strong offline + on-device ML story, large contributor pool. |
 | Web | **TypeScript / Next.js** | SEO for public knowledge pages; curator and admin tools. |
@@ -107,7 +108,7 @@ A deliberately **polyglot** stack — each language where it is strongest. All o
 
 ## Status
 
-🚧 **Planning phase.** This repository currently holds the vision, research, architecture decisions and project governance. No production code exists yet — which makes **now the best time to shape it.** See the [roadmap](ROADMAP.md).
+🚧 **Early build.** The vision, research, architecture and governance are in place. The first code is the Tshivenda text kernel in [`packages/venda-text`](packages/venda-text/README.md), recorded in [ADR-0010](docs/adr/0010-venda-text-kernel.md). The plant and culture app remains the flagship use case, but the language layer comes first. See the [roadmap](ROADMAP.md).
 
 ## Get involved
 
@@ -146,3 +147,5 @@ Reservoir is an educational and cultural-preservation project. **It does not pro
 ## Acknowledgements
 
 Reservoir stands on the shoulders of the [SANBI](https://www.sanbi.org/) National Plant Checklist, [SADiLaR](https://www.sadilar.org/), [Masakhane](https://www.masakhane.io/), [Lelapa AI](https://lelapa.ai/), [Mozilla Common Voice](https://commonvoice.mozilla.org/), [Pl@ntNet](https://plantnet.org/), [iNaturalist](https://www.inaturalist.org/), [GBIF](https://www.gbif.org/), [Local Contexts](https://localcontexts.org/) and the [CARE Principles](https://www.gida-global.org/care) — and above all on the people who held this knowledge long before it had a database.
+
+The Tshivenda work also depends on Swivuriso / African Next Voices and the NCHLT corpora from SADiLaR.
