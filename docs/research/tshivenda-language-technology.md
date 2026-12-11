@@ -1,6 +1,6 @@
 # Tshivenda language technology: 2026 landscape and proposed approach
 
-*Status: desk research, 11 December 2026. The language-platform direction is decided. Figures marked **(verify)** come from secondary sources and should be checked against primary documentation before we depend on them.*
+*Status: desk research and first implementation, 11 December 2026. The language-platform direction is decided, and the text kernel v0 is in [`packages/venda-text`](../../packages/venda-text/README.md) ([ADR-0010](../adr/0010-venda-text-kernel.md)). Figures marked **(verify)** come from secondary sources and should be checked against primary documentation before we depend on them.*
 
 ## Why this matters to Reservoir
 
